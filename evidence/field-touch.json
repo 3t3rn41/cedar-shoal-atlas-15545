@@ -1,0 +1,1384 @@
+{
+  "pass": true,
+  "exit": 0,
+  "mode": "touch",
+  "version": "140.0.7339.0",
+  "phases": [
+    {
+      "label": "accepted",
+      "x": 23,
+      "y": 16,
+      "steps": 0,
+      "notes": 0,
+      "layer": "land",
+      "panel": "",
+      "coins": 14,
+      "seals": 0,
+      "finds": 3072,
+      "relics": 0,
+      "kit": 0,
+      "offered": 1,
+      "done": 0,
+      "whale": false
+    },
+    {
+      "label": "island-0",
+      "x": 11,
+      "y": 7,
+      "steps": 21,
+      "notes": 1,
+      "layer": "land",
+      "panel": "",
+      "coins": 60,
+      "seals": 1,
+      "finds": 3075,
+      "relics": 0,
+      "kit": 0,
+      "offered": 3,
+      "done": 1,
+      "whale": false
+    },
+    {
+      "label": "island-2",
+      "x": 25,
+      "y": 4,
+      "steps": 38,
+      "notes": 5,
+      "layer": "land",
+      "panel": "",
+      "coins": 107,
+      "seals": 5,
+      "finds": 3123,
+      "relics": 0,
+      "kit": 0,
+      "offered": 7,
+      "done": 3,
+      "whale": false
+    },
+    {
+      "label": "island-3",
+      "x": 39,
+      "y": 9,
+      "steps": 57,
+      "notes": 13,
+      "layer": "land",
+      "panel": "",
+      "coins": 159,
+      "seals": 13,
+      "finds": 3315,
+      "relics": 0,
+      "kit": 0,
+      "offered": 15,
+      "done": 7,
+      "whale": false
+    },
+    {
+      "label": "island-4",
+      "x": 40,
+      "y": 25,
+      "steps": 76,
+      "notes": 29,
+      "layer": "land",
+      "panel": "",
+      "coins": 205,
+      "seals": 29,
+      "finds": 4083,
+      "relics": 0,
+      "kit": 0,
+      "offered": 31,
+      "done": 15,
+      "whale": false
+    },
+    {
+      "label": "island-1",
+      "x": 12,
+      "y": 26,
+      "steps": 113,
+      "notes": 31,
+      "layer": "land",
+      "panel": "",
+      "coins": 259,
+      "seals": 31,
+      "finds": 4095,
+      "relics": 0,
+      "kit": 0,
+      "offered": 63,
+      "done": 31,
+      "whale": false
+    },
+    {
+      "label": "equipped",
+      "x": 23,
+      "y": 16,
+      "steps": 134,
+      "notes": 31,
+      "layer": "sea",
+      "panel": "",
+      "coins": 169,
+      "seals": 31,
+      "finds": 4095,
+      "relics": 0,
+      "kit": 31,
+      "offered": 63,
+      "done": 63,
+      "whale": false
+    },
+    {
+      "label": "relic1",
+      "x": 17,
+      "y": 10,
+      "steps": 146,
+      "notes": 31,
+      "layer": "sea",
+      "panel": "",
+      "coins": 191,
+      "seals": 31,
+      "finds": 4095,
+      "relics": 1,
+      "kit": 31,
+      "offered": 63,
+      "done": 63,
+      "whale": false
+    },
+    {
+      "label": "relic2",
+      "x": 20,
+      "y": 22,
+      "steps": 161,
+      "notes": 31,
+      "layer": "sea",
+      "panel": "",
+      "coins": 213,
+      "seals": 31,
+      "finds": 4095,
+      "relics": 3,
+      "kit": 31,
+      "offered": 63,
+      "done": 63,
+      "whale": false
+    },
+    {
+      "label": "relic3",
+      "x": 38,
+      "y": 18,
+      "steps": 189,
+      "notes": 31,
+      "layer": "sea",
+      "panel": "",
+      "coins": 235,
+      "seals": 31,
+      "finds": 4095,
+      "relics": 7,
+      "kit": 31,
+      "offered": 63,
+      "done": 63,
+      "whale": false
+    },
+    {
+      "label": "sealed",
+      "x": 23,
+      "y": 16,
+      "steps": 250,
+      "notes": 31,
+      "layer": "sea",
+      "panel": "",
+      "coins": 271,
+      "seals": 31,
+      "finds": 4095,
+      "relics": 7,
+      "kit": 31,
+      "offered": 63,
+      "done": 63,
+      "whale": true
+    },
+    {
+      "label": "reset",
+      "x": 23,
+      "y": 16,
+      "steps": 0,
+      "notes": 0,
+      "layer": "sea",
+      "panel": "",
+      "coins": 6,
+      "seals": 0,
+      "finds": 0,
+      "relics": 0,
+      "kit": 0,
+      "offered": 0,
+      "done": 0,
+      "whale": false
+    }
+  ],
+  "trail": [
+    [
+      "tap",
+      184,
+      539
+    ],
+    [
+      "tap",
+      617,
+      52
+    ],
+    [
+      "tap",
+      1178,
+      587
+    ],
+    [
+      "tap",
+      791,
+      210
+    ],
+    [
+      "tap",
+      1174,
+      105
+    ],
+    [
+      "tap",
+      1022,
+      656
+    ],
+    [
+      "picture",
+      "tour-touch-pier.png"
+    ],
+    [
+      "tap",
+      558,
+      64
+    ],
+    [
+      "picture",
+      "tour-touch-resident.png"
+    ],
+    [
+      "tap",
+      733,
+      523
+    ],
+    [
+      "tap",
+      646,
+      64
+    ],
+    [
+      "tap",
+      637,
+      506
+    ],
+    [
+      "tap",
+      822,
+      64
+    ],
+    [
+      "tap",
+      637,
+      506
+    ],
+    [
+      "tap",
+      910,
+      64
+    ],
+    [
+      "tap",
+      1096,
+      650
+    ],
+    [
+      "tap",
+      1171,
+      63
+    ],
+    [
+      "tap",
+      1190,
+      205
+    ],
+    [
+      "tap",
+      910,
+      182
+    ],
+    [
+      "tap",
+      1151,
+      578
+    ],
+    [
+      "tap",
+      1185,
+      646
+    ],
+    [
+      "tap",
+      1022,
+      656
+    ],
+    [
+      "tap",
+      558,
+      64
+    ],
+    [
+      "tap",
+      721,
+      522
+    ],
+    [
+      "tap",
+      641,
+      508
+    ],
+    [
+      "tap",
+      558,
+      64
+    ],
+    [
+      "tap",
+      710,
+      522
+    ],
+    [
+      "tap",
+      646,
+      64
+    ],
+    [
+      "tap",
+      637,
+      506
+    ],
+    [
+      "tap",
+      734,
+      64
+    ],
+    [
+      "tap",
+      977,
+      415
+    ],
+    [
+      "tap",
+      988,
+      491
+    ],
+    [
+      "tap",
+      262,
+      439
+    ],
+    [
+      "picture",
+      "tour-touch-device-0.png"
+    ],
+    [
+      "tap",
+      400,
+      430
+    ],
+    [
+      "tap",
+      676,
+      430
+    ],
+    [
+      "tap",
+      262,
+      430
+    ],
+    [
+      "tap",
+      538,
+      430
+    ],
+    [
+      "tap",
+      262,
+      430
+    ],
+    [
+      "tap",
+      676,
+      430
+    ],
+    [
+      "tap",
+      400,
+      430
+    ],
+    [
+      "tap",
+      538,
+      430
+    ],
+    [
+      "tap",
+      645,
+      512
+    ],
+    [
+      "picture",
+      "tour-touch-isle-0.png"
+    ],
+    [
+      "tap",
+      822,
+      64
+    ],
+    [
+      "tap",
+      637,
+      506
+    ],
+    [
+      "tap",
+      1171,
+      63
+    ],
+    [
+      "tap",
+      1190,
+      205
+    ],
+    [
+      "tap",
+      910,
+      298
+    ],
+    [
+      "tap",
+      1185,
+      646
+    ],
+    [
+      "tap",
+      1022,
+      656
+    ],
+    [
+      "tap",
+      558,
+      64
+    ],
+    [
+      "tap",
+      721,
+      522
+    ],
+    [
+      "tap",
+      641,
+      508
+    ],
+    [
+      "tap",
+      558,
+      64
+    ],
+    [
+      "tap",
+      710,
+      522
+    ],
+    [
+      "tap",
+      646,
+      64
+    ],
+    [
+      "tap",
+      637,
+      506
+    ],
+    [
+      "tap",
+      734,
+      64
+    ],
+    [
+      "tap",
+      977,
+      415
+    ],
+    [
+      "tap",
+      988,
+      491
+    ],
+    [
+      "picture",
+      "tour-touch-device-2.png"
+    ],
+    [
+      "tap",
+      277,
+      420
+    ],
+    [
+      "tap",
+      462,
+      420
+    ],
+    [
+      "tap",
+      462,
+      420
+    ],
+    [
+      "tap",
+      647,
+      420
+    ],
+    [
+      "tap",
+      647,
+      420
+    ],
+    [
+      "tap",
+      277,
+      420
+    ],
+    [
+      "tap",
+      462,
+      420
+    ],
+    [
+      "tap",
+      647,
+      420
+    ],
+    [
+      "tap",
+      277,
+      420
+    ],
+    [
+      "tap",
+      462,
+      420
+    ],
+    [
+      "tap",
+      462,
+      420
+    ],
+    [
+      "tap",
+      647,
+      420
+    ],
+    [
+      "tap",
+      647,
+      420
+    ],
+    [
+      "tap",
+      277,
+      420
+    ],
+    [
+      "tap",
+      645,
+      512
+    ],
+    [
+      "picture",
+      "tour-touch-isle-2.png"
+    ],
+    [
+      "tap",
+      822,
+      64
+    ],
+    [
+      "tap",
+      637,
+      506
+    ],
+    [
+      "reload"
+    ],
+    [
+      "tap",
+      1190,
+      205
+    ],
+    [
+      "tap",
+      910,
+      356
+    ],
+    [
+      "tap",
+      1151,
+      578
+    ],
+    [
+      "tap",
+      1185,
+      646
+    ],
+    [
+      "tap",
+      1022,
+      656
+    ],
+    [
+      "tap",
+      558,
+      64
+    ],
+    [
+      "tap",
+      721,
+      522
+    ],
+    [
+      "tap",
+      641,
+      508
+    ],
+    [
+      "tap",
+      558,
+      64
+    ],
+    [
+      "tap",
+      710,
+      522
+    ],
+    [
+      "tap",
+      646,
+      64
+    ],
+    [
+      "tap",
+      637,
+      506
+    ],
+    [
+      "tap",
+      734,
+      64
+    ],
+    [
+      "tap",
+      977,
+      415
+    ],
+    [
+      "tap",
+      988,
+      491
+    ],
+    [
+      "picture",
+      "tour-touch-device-3.png"
+    ],
+    [
+      "tap",
+      374,
+      431
+    ],
+    [
+      "tap",
+      374,
+      267
+    ],
+    [
+      "tap",
+      558,
+      267
+    ],
+    [
+      "tap",
+      558,
+      513
+    ],
+    [
+      "picture",
+      "tour-touch-seal.png"
+    ],
+    [
+      "tap",
+      645,
+      512
+    ],
+    [
+      "picture",
+      "tour-touch-isle-3.png"
+    ],
+    [
+      "tap",
+      822,
+      64
+    ],
+    [
+      "tap",
+      637,
+      506
+    ],
+    [
+      "tap",
+      1171,
+      63
+    ],
+    [
+      "tap",
+      1190,
+      205
+    ],
+    [
+      "tap",
+      910,
+      414
+    ],
+    [
+      "tap",
+      1185,
+      646
+    ],
+    [
+      "tap",
+      1022,
+      656
+    ],
+    [
+      "tap",
+      558,
+      64
+    ],
+    [
+      "tap",
+      721,
+      522
+    ],
+    [
+      "tap",
+      641,
+      508
+    ],
+    [
+      "tap",
+      558,
+      64
+    ],
+    [
+      "tap",
+      710,
+      522
+    ],
+    [
+      "tap",
+      646,
+      64
+    ],
+    [
+      "tap",
+      637,
+      506
+    ],
+    [
+      "tap",
+      734,
+      64
+    ],
+    [
+      "tap",
+      977,
+      415
+    ],
+    [
+      "tap",
+      988,
+      491
+    ],
+    [
+      "picture",
+      "tour-touch-device-4.png"
+    ],
+    [
+      "tap",
+      344,
+      286
+    ],
+    [
+      "tap",
+      464,
+      286
+    ],
+    [
+      "tap",
+      584,
+      395
+    ],
+    [
+      "tap",
+      344,
+      504
+    ],
+    [
+      "tap",
+      584,
+      504
+    ],
+    [
+      "tap",
+      645,
+      512
+    ],
+    [
+      "picture",
+      "tour-touch-isle-4.png"
+    ],
+    [
+      "tap",
+      822,
+      64
+    ],
+    [
+      "tap",
+      637,
+      506
+    ],
+    [
+      "tap",
+      1171,
+      63
+    ],
+    [
+      "tap",
+      1190,
+      205
+    ],
+    [
+      "tap",
+      910,
+      240
+    ],
+    [
+      "tap",
+      1185,
+      646
+    ],
+    [
+      "tap",
+      1022,
+      656
+    ],
+    [
+      "tap",
+      558,
+      64
+    ],
+    [
+      "tap",
+      721,
+      522
+    ],
+    [
+      "tap",
+      641,
+      508
+    ],
+    [
+      "tap",
+      558,
+      64
+    ],
+    [
+      "tap",
+      710,
+      522
+    ],
+    [
+      "tap",
+      646,
+      64
+    ],
+    [
+      "tap",
+      637,
+      506
+    ],
+    [
+      "tap",
+      734,
+      64
+    ],
+    [
+      "tap",
+      977,
+      415
+    ],
+    [
+      "tap",
+      988,
+      491
+    ],
+    [
+      "picture",
+      "tour-touch-device-1.png"
+    ],
+    [
+      "tap",
+      323,
+      235
+    ],
+    [
+      "tap",
+      417,
+      235
+    ],
+    [
+      "tap",
+      417,
+      329
+    ],
+    [
+      "tap",
+      417,
+      329
+    ],
+    [
+      "tap",
+      417,
+      329
+    ],
+    [
+      "tap",
+      511,
+      329
+    ],
+    [
+      "tap",
+      511,
+      329
+    ],
+    [
+      "tap",
+      511,
+      423
+    ],
+    [
+      "tap",
+      417,
+      423
+    ],
+    [
+      "tap",
+      417,
+      423
+    ],
+    [
+      "tap",
+      417,
+      423
+    ],
+    [
+      "tap",
+      417,
+      517
+    ],
+    [
+      "tap",
+      417,
+      517
+    ],
+    [
+      "tap",
+      511,
+      517
+    ],
+    [
+      "tap",
+      605,
+      517
+    ],
+    [
+      "tap",
+      645,
+      512
+    ],
+    [
+      "picture",
+      "tour-touch-isle-1.png"
+    ],
+    [
+      "tap",
+      822,
+      64
+    ],
+    [
+      "tap",
+      637,
+      506
+    ],
+    [
+      "tap",
+      1171,
+      63
+    ],
+    [
+      "tap",
+      1190,
+      205
+    ],
+    [
+      "tap",
+      910,
+      472
+    ],
+    [
+      "tap",
+      1022,
+      656
+    ],
+    [
+      "tap",
+      558,
+      64
+    ],
+    [
+      "tap",
+      721,
+      522
+    ],
+    [
+      "tap",
+      641,
+      508
+    ],
+    [
+      "tap",
+      1032,
+      58
+    ],
+    [
+      "picture",
+      "tour-touch-jobs.png"
+    ],
+    [
+      "tap",
+      1161,
+      85
+    ],
+    [
+      "tap",
+      734,
+      64
+    ],
+    [
+      "tap",
+      812,
+      203
+    ],
+    [
+      "tap",
+      812,
+      282
+    ],
+    [
+      "tap",
+      812,
+      361
+    ],
+    [
+      "tap",
+      812,
+      440
+    ],
+    [
+      "tap",
+      812,
+      519
+    ],
+    [
+      "picture",
+      "tour-touch-upgraded.png"
+    ],
+    [
+      "reload"
+    ],
+    [
+      "tap",
+      1190,
+      205
+    ],
+    [
+      "tap",
+      873,
+      629
+    ],
+    [
+      "tap",
+      1151,
+      578
+    ],
+    [
+      "tap",
+      1013,
+      661
+    ],
+    [
+      "picture",
+      "tour-touch-diver.png"
+    ],
+    [
+      "tap",
+      1003,
+      58
+    ],
+    [
+      "tap",
+      263,
+      449
+    ],
+    [
+      "tap",
+      639,
+      211
+    ],
+    [
+      "tap",
+      1071,
+      418
+    ],
+    [
+      "tap",
+      758,
+      552
+    ],
+    [
+      "tap",
+      166,
+      170
+    ],
+    [
+      "tap",
+      650,
+      508
+    ],
+    [
+      "tap",
+      1190,
+      205
+    ],
+    [
+      "tap",
+      1005,
+      629
+    ],
+    [
+      "tap",
+      1013,
+      661
+    ],
+    [
+      "tap",
+      363,
+      239
+    ],
+    [
+      "tap",
+      1090,
+      263
+    ],
+    [
+      "tap",
+      528,
+      506
+    ],
+    [
+      "tap",
+      277,
+      547
+    ],
+    [
+      "tap",
+      1090,
+      164
+    ],
+    [
+      "tap",
+      650,
+      508
+    ],
+    [
+      "tap",
+      1190,
+      205
+    ],
+    [
+      "tap",
+      1137,
+      629
+    ],
+    [
+      "tap",
+      1013,
+      661
+    ],
+    [
+      "tap",
+      1026,
+      221
+    ],
+    [
+      "tap",
+      847,
+      542
+    ],
+    [
+      "tap",
+      232,
+      352
+    ],
+    [
+      "tap",
+      586,
+      406
+    ],
+    [
+      "picture",
+      "tour-touch-salvage.png"
+    ],
+    [
+      "tap",
+      638,
+      157
+    ],
+    [
+      "tap",
+      650,
+      508
+    ],
+    [
+      "tap",
+      1190,
+      205
+    ],
+    [
+      "picture",
+      "tour-touch-whale-route.png"
+    ],
+    [
+      "tap",
+      1195,
+      76
+    ],
+    [
+      "tap",
+      1190,
+      205
+    ],
+    [
+      "tap",
+      183,
+      357
+    ],
+    [
+      "tap",
+      1022,
+      652
+    ],
+    [
+      "tap",
+      1020,
+      598
+    ],
+    [
+      "picture",
+      "tour-touch-deep-whales.png"
+    ],
+    [
+      "tap",
+      1020,
+      598
+    ],
+    [
+      "picture",
+      "tour-touch-whale.png"
+    ],
+    [
+      "tap",
+      1019,
+      604
+    ],
+    [
+      "tap",
+      603,
+      504
+    ],
+    [
+      "tap",
+      1190,
+      205
+    ],
+    [
+      "tap",
+      910,
+      472
+    ],
+    [
+      "tap",
+      1179,
+      658
+    ],
+    [
+      "reload"
+    ],
+    [
+      "picture",
+      "tour-touch-true-end.png"
+    ],
+    [
+      "tap",
+      616,
+      613
+    ],
+    [
+      "tap",
+      765,
+      448
+    ],
+    [
+      "reload"
+    ]
+  ],
+  "photos": [
+    "tour-touch-pier.png",
+    "tour-touch-resident.png",
+    "tour-touch-device-0.png",
+    "tour-touch-isle-0.png",
+    "tour-touch-device-2.png",
+    "tour-touch-isle-2.png",
+    "tour-touch-device-3.png",
+    "tour-touch-seal.png",
+    "tour-touch-isle-3.png",
+    "tour-touch-device-4.png",
+    "tour-touch-isle-4.png",
+    "tour-touch-device-1.png",
+    "tour-touch-isle-1.png",
+    "tour-touch-jobs.png",
+    "tour-touch-upgraded.png",
+    "tour-touch-diver.png",
+    "tour-touch-salvage.png",
+    "tour-touch-whale-route.png",
+    "tour-touch-deep-whales.png",
+    "tour-touch-whale.png",
+    "tour-touch-true-end.png"
+  ],
+  "errors": []
+}

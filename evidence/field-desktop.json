@@ -1,0 +1,1384 @@
+{
+  "pass": true,
+  "exit": 0,
+  "mode": "desktop",
+  "version": "140.0.7339.0",
+  "phases": [
+    {
+      "label": "accepted",
+      "x": 23,
+      "y": 16,
+      "steps": 0,
+      "notes": 0,
+      "layer": "land",
+      "panel": "",
+      "coins": 14,
+      "seals": 0,
+      "finds": 3072,
+      "relics": 0,
+      "kit": 0,
+      "offered": 1,
+      "done": 0,
+      "whale": false
+    },
+    {
+      "label": "island-0",
+      "x": 11,
+      "y": 7,
+      "steps": 21,
+      "notes": 1,
+      "layer": "land",
+      "panel": "",
+      "coins": 60,
+      "seals": 1,
+      "finds": 3075,
+      "relics": 0,
+      "kit": 0,
+      "offered": 3,
+      "done": 1,
+      "whale": false
+    },
+    {
+      "label": "island-2",
+      "x": 25,
+      "y": 4,
+      "steps": 38,
+      "notes": 5,
+      "layer": "land",
+      "panel": "",
+      "coins": 107,
+      "seals": 5,
+      "finds": 3123,
+      "relics": 0,
+      "kit": 0,
+      "offered": 7,
+      "done": 3,
+      "whale": false
+    },
+    {
+      "label": "island-3",
+      "x": 39,
+      "y": 9,
+      "steps": 57,
+      "notes": 13,
+      "layer": "land",
+      "panel": "",
+      "coins": 159,
+      "seals": 13,
+      "finds": 3315,
+      "relics": 0,
+      "kit": 0,
+      "offered": 15,
+      "done": 7,
+      "whale": false
+    },
+    {
+      "label": "island-4",
+      "x": 40,
+      "y": 25,
+      "steps": 76,
+      "notes": 29,
+      "layer": "land",
+      "panel": "",
+      "coins": 205,
+      "seals": 29,
+      "finds": 4083,
+      "relics": 0,
+      "kit": 0,
+      "offered": 31,
+      "done": 15,
+      "whale": false
+    },
+    {
+      "label": "island-1",
+      "x": 12,
+      "y": 26,
+      "steps": 113,
+      "notes": 31,
+      "layer": "land",
+      "panel": "",
+      "coins": 259,
+      "seals": 31,
+      "finds": 4095,
+      "relics": 0,
+      "kit": 0,
+      "offered": 63,
+      "done": 31,
+      "whale": false
+    },
+    {
+      "label": "equipped",
+      "x": 23,
+      "y": 16,
+      "steps": 134,
+      "notes": 31,
+      "layer": "sea",
+      "panel": "",
+      "coins": 169,
+      "seals": 31,
+      "finds": 4095,
+      "relics": 0,
+      "kit": 31,
+      "offered": 63,
+      "done": 63,
+      "whale": false
+    },
+    {
+      "label": "relic1",
+      "x": 17,
+      "y": 10,
+      "steps": 146,
+      "notes": 31,
+      "layer": "sea",
+      "panel": "",
+      "coins": 191,
+      "seals": 31,
+      "finds": 4095,
+      "relics": 1,
+      "kit": 31,
+      "offered": 63,
+      "done": 63,
+      "whale": false
+    },
+    {
+      "label": "relic2",
+      "x": 20,
+      "y": 22,
+      "steps": 161,
+      "notes": 31,
+      "layer": "sea",
+      "panel": "",
+      "coins": 213,
+      "seals": 31,
+      "finds": 4095,
+      "relics": 3,
+      "kit": 31,
+      "offered": 63,
+      "done": 63,
+      "whale": false
+    },
+    {
+      "label": "relic3",
+      "x": 38,
+      "y": 18,
+      "steps": 189,
+      "notes": 31,
+      "layer": "sea",
+      "panel": "",
+      "coins": 235,
+      "seals": 31,
+      "finds": 4095,
+      "relics": 7,
+      "kit": 31,
+      "offered": 63,
+      "done": 63,
+      "whale": false
+    },
+    {
+      "label": "sealed",
+      "x": 23,
+      "y": 16,
+      "steps": 250,
+      "notes": 31,
+      "layer": "sea",
+      "panel": "",
+      "coins": 271,
+      "seals": 31,
+      "finds": 4095,
+      "relics": 7,
+      "kit": 31,
+      "offered": 63,
+      "done": 63,
+      "whale": true
+    },
+    {
+      "label": "reset",
+      "x": 23,
+      "y": 16,
+      "steps": 0,
+      "notes": 0,
+      "layer": "sea",
+      "panel": "",
+      "coins": 6,
+      "seals": 0,
+      "finds": 0,
+      "relics": 0,
+      "kit": 0,
+      "offered": 0,
+      "done": 0,
+      "whale": false
+    }
+  ],
+  "trail": [
+    [
+      "click",
+      184,
+      539
+    ],
+    [
+      "click",
+      617,
+      52
+    ],
+    [
+      "click",
+      1178,
+      587
+    ],
+    [
+      "click",
+      791,
+      210
+    ],
+    [
+      "click",
+      1174,
+      105
+    ],
+    [
+      "click",
+      1022,
+      656
+    ],
+    [
+      "picture",
+      "tour-desktop-pier.png"
+    ],
+    [
+      "click",
+      558,
+      64
+    ],
+    [
+      "picture",
+      "tour-desktop-resident.png"
+    ],
+    [
+      "click",
+      733,
+      523
+    ],
+    [
+      "click",
+      646,
+      64
+    ],
+    [
+      "click",
+      637,
+      506
+    ],
+    [
+      "click",
+      822,
+      64
+    ],
+    [
+      "click",
+      637,
+      506
+    ],
+    [
+      "click",
+      910,
+      64
+    ],
+    [
+      "click",
+      1096,
+      650
+    ],
+    [
+      "click",
+      1171,
+      63
+    ],
+    [
+      "click",
+      1190,
+      205
+    ],
+    [
+      "click",
+      910,
+      182
+    ],
+    [
+      "click",
+      1151,
+      578
+    ],
+    [
+      "click",
+      1185,
+      646
+    ],
+    [
+      "click",
+      1022,
+      656
+    ],
+    [
+      "click",
+      558,
+      64
+    ],
+    [
+      "click",
+      721,
+      522
+    ],
+    [
+      "click",
+      641,
+      508
+    ],
+    [
+      "click",
+      558,
+      64
+    ],
+    [
+      "click",
+      710,
+      522
+    ],
+    [
+      "click",
+      646,
+      64
+    ],
+    [
+      "click",
+      637,
+      506
+    ],
+    [
+      "click",
+      734,
+      64
+    ],
+    [
+      "click",
+      977,
+      415
+    ],
+    [
+      "click",
+      988,
+      491
+    ],
+    [
+      "click",
+      262,
+      439
+    ],
+    [
+      "picture",
+      "tour-desktop-device-0.png"
+    ],
+    [
+      "click",
+      400,
+      430
+    ],
+    [
+      "click",
+      676,
+      430
+    ],
+    [
+      "click",
+      262,
+      430
+    ],
+    [
+      "click",
+      538,
+      430
+    ],
+    [
+      "click",
+      262,
+      430
+    ],
+    [
+      "click",
+      676,
+      430
+    ],
+    [
+      "click",
+      400,
+      430
+    ],
+    [
+      "click",
+      538,
+      430
+    ],
+    [
+      "click",
+      645,
+      512
+    ],
+    [
+      "picture",
+      "tour-desktop-isle-0.png"
+    ],
+    [
+      "click",
+      822,
+      64
+    ],
+    [
+      "click",
+      637,
+      506
+    ],
+    [
+      "click",
+      1171,
+      63
+    ],
+    [
+      "click",
+      1190,
+      205
+    ],
+    [
+      "click",
+      910,
+      298
+    ],
+    [
+      "click",
+      1185,
+      646
+    ],
+    [
+      "click",
+      1022,
+      656
+    ],
+    [
+      "click",
+      558,
+      64
+    ],
+    [
+      "click",
+      721,
+      522
+    ],
+    [
+      "click",
+      641,
+      508
+    ],
+    [
+      "click",
+      558,
+      64
+    ],
+    [
+      "click",
+      710,
+      522
+    ],
+    [
+      "click",
+      646,
+      64
+    ],
+    [
+      "click",
+      637,
+      506
+    ],
+    [
+      "click",
+      734,
+      64
+    ],
+    [
+      "click",
+      977,
+      415
+    ],
+    [
+      "click",
+      988,
+      491
+    ],
+    [
+      "picture",
+      "tour-desktop-device-2.png"
+    ],
+    [
+      "click",
+      277,
+      420
+    ],
+    [
+      "click",
+      462,
+      420
+    ],
+    [
+      "click",
+      462,
+      420
+    ],
+    [
+      "click",
+      647,
+      420
+    ],
+    [
+      "click",
+      647,
+      420
+    ],
+    [
+      "click",
+      277,
+      420
+    ],
+    [
+      "click",
+      462,
+      420
+    ],
+    [
+      "click",
+      647,
+      420
+    ],
+    [
+      "click",
+      277,
+      420
+    ],
+    [
+      "click",
+      462,
+      420
+    ],
+    [
+      "click",
+      462,
+      420
+    ],
+    [
+      "click",
+      647,
+      420
+    ],
+    [
+      "click",
+      647,
+      420
+    ],
+    [
+      "click",
+      277,
+      420
+    ],
+    [
+      "click",
+      645,
+      512
+    ],
+    [
+      "picture",
+      "tour-desktop-isle-2.png"
+    ],
+    [
+      "click",
+      822,
+      64
+    ],
+    [
+      "click",
+      637,
+      506
+    ],
+    [
+      "reload"
+    ],
+    [
+      "click",
+      1190,
+      205
+    ],
+    [
+      "click",
+      910,
+      356
+    ],
+    [
+      "click",
+      1151,
+      578
+    ],
+    [
+      "click",
+      1185,
+      646
+    ],
+    [
+      "click",
+      1022,
+      656
+    ],
+    [
+      "click",
+      558,
+      64
+    ],
+    [
+      "click",
+      721,
+      522
+    ],
+    [
+      "click",
+      641,
+      508
+    ],
+    [
+      "click",
+      558,
+      64
+    ],
+    [
+      "click",
+      710,
+      522
+    ],
+    [
+      "click",
+      646,
+      64
+    ],
+    [
+      "click",
+      637,
+      506
+    ],
+    [
+      "click",
+      734,
+      64
+    ],
+    [
+      "click",
+      977,
+      415
+    ],
+    [
+      "click",
+      988,
+      491
+    ],
+    [
+      "picture",
+      "tour-desktop-device-3.png"
+    ],
+    [
+      "click",
+      374,
+      431
+    ],
+    [
+      "click",
+      374,
+      267
+    ],
+    [
+      "click",
+      558,
+      267
+    ],
+    [
+      "click",
+      558,
+      513
+    ],
+    [
+      "picture",
+      "tour-desktop-seal.png"
+    ],
+    [
+      "click",
+      645,
+      512
+    ],
+    [
+      "picture",
+      "tour-desktop-isle-3.png"
+    ],
+    [
+      "click",
+      822,
+      64
+    ],
+    [
+      "click",
+      637,
+      506
+    ],
+    [
+      "click",
+      1171,
+      63
+    ],
+    [
+      "click",
+      1190,
+      205
+    ],
+    [
+      "click",
+      910,
+      414
+    ],
+    [
+      "click",
+      1185,
+      646
+    ],
+    [
+      "click",
+      1022,
+      656
+    ],
+    [
+      "click",
+      558,
+      64
+    ],
+    [
+      "click",
+      721,
+      522
+    ],
+    [
+      "click",
+      641,
+      508
+    ],
+    [
+      "click",
+      558,
+      64
+    ],
+    [
+      "click",
+      710,
+      522
+    ],
+    [
+      "click",
+      646,
+      64
+    ],
+    [
+      "click",
+      637,
+      506
+    ],
+    [
+      "click",
+      734,
+      64
+    ],
+    [
+      "click",
+      977,
+      415
+    ],
+    [
+      "click",
+      988,
+      491
+    ],
+    [
+      "picture",
+      "tour-desktop-device-4.png"
+    ],
+    [
+      "click",
+      344,
+      286
+    ],
+    [
+      "click",
+      464,
+      286
+    ],
+    [
+      "click",
+      584,
+      395
+    ],
+    [
+      "click",
+      344,
+      504
+    ],
+    [
+      "click",
+      584,
+      504
+    ],
+    [
+      "click",
+      645,
+      512
+    ],
+    [
+      "picture",
+      "tour-desktop-isle-4.png"
+    ],
+    [
+      "click",
+      822,
+      64
+    ],
+    [
+      "click",
+      637,
+      506
+    ],
+    [
+      "click",
+      1171,
+      63
+    ],
+    [
+      "click",
+      1190,
+      205
+    ],
+    [
+      "click",
+      910,
+      240
+    ],
+    [
+      "click",
+      1185,
+      646
+    ],
+    [
+      "click",
+      1022,
+      656
+    ],
+    [
+      "click",
+      558,
+      64
+    ],
+    [
+      "click",
+      721,
+      522
+    ],
+    [
+      "click",
+      641,
+      508
+    ],
+    [
+      "click",
+      558,
+      64
+    ],
+    [
+      "click",
+      710,
+      522
+    ],
+    [
+      "click",
+      646,
+      64
+    ],
+    [
+      "click",
+      637,
+      506
+    ],
+    [
+      "click",
+      734,
+      64
+    ],
+    [
+      "click",
+      977,
+      415
+    ],
+    [
+      "click",
+      988,
+      491
+    ],
+    [
+      "picture",
+      "tour-desktop-device-1.png"
+    ],
+    [
+      "click",
+      323,
+      235
+    ],
+    [
+      "click",
+      417,
+      235
+    ],
+    [
+      "click",
+      417,
+      329
+    ],
+    [
+      "click",
+      417,
+      329
+    ],
+    [
+      "click",
+      417,
+      329
+    ],
+    [
+      "click",
+      511,
+      329
+    ],
+    [
+      "click",
+      511,
+      329
+    ],
+    [
+      "click",
+      511,
+      423
+    ],
+    [
+      "click",
+      417,
+      423
+    ],
+    [
+      "click",
+      417,
+      423
+    ],
+    [
+      "click",
+      417,
+      423
+    ],
+    [
+      "click",
+      417,
+      517
+    ],
+    [
+      "click",
+      417,
+      517
+    ],
+    [
+      "click",
+      511,
+      517
+    ],
+    [
+      "click",
+      605,
+      517
+    ],
+    [
+      "click",
+      645,
+      512
+    ],
+    [
+      "picture",
+      "tour-desktop-isle-1.png"
+    ],
+    [
+      "click",
+      822,
+      64
+    ],
+    [
+      "click",
+      637,
+      506
+    ],
+    [
+      "click",
+      1171,
+      63
+    ],
+    [
+      "click",
+      1190,
+      205
+    ],
+    [
+      "click",
+      910,
+      472
+    ],
+    [
+      "click",
+      1022,
+      656
+    ],
+    [
+      "click",
+      558,
+      64
+    ],
+    [
+      "click",
+      721,
+      522
+    ],
+    [
+      "click",
+      641,
+      508
+    ],
+    [
+      "click",
+      1032,
+      58
+    ],
+    [
+      "picture",
+      "tour-desktop-jobs.png"
+    ],
+    [
+      "click",
+      1161,
+      85
+    ],
+    [
+      "click",
+      734,
+      64
+    ],
+    [
+      "click",
+      812,
+      203
+    ],
+    [
+      "click",
+      812,
+      282
+    ],
+    [
+      "click",
+      812,
+      361
+    ],
+    [
+      "click",
+      812,
+      440
+    ],
+    [
+      "click",
+      812,
+      519
+    ],
+    [
+      "picture",
+      "tour-desktop-upgraded.png"
+    ],
+    [
+      "reload"
+    ],
+    [
+      "click",
+      1190,
+      205
+    ],
+    [
+      "click",
+      873,
+      629
+    ],
+    [
+      "click",
+      1151,
+      578
+    ],
+    [
+      "click",
+      1013,
+      661
+    ],
+    [
+      "picture",
+      "tour-desktop-diver.png"
+    ],
+    [
+      "click",
+      1003,
+      58
+    ],
+    [
+      "click",
+      263,
+      449
+    ],
+    [
+      "click",
+      639,
+      211
+    ],
+    [
+      "click",
+      1071,
+      418
+    ],
+    [
+      "click",
+      758,
+      552
+    ],
+    [
+      "click",
+      166,
+      170
+    ],
+    [
+      "click",
+      650,
+      508
+    ],
+    [
+      "click",
+      1190,
+      205
+    ],
+    [
+      "click",
+      1005,
+      629
+    ],
+    [
+      "click",
+      1013,
+      661
+    ],
+    [
+      "click",
+      363,
+      239
+    ],
+    [
+      "click",
+      1090,
+      263
+    ],
+    [
+      "click",
+      528,
+      506
+    ],
+    [
+      "click",
+      277,
+      547
+    ],
+    [
+      "click",
+      1090,
+      164
+    ],
+    [
+      "click",
+      650,
+      508
+    ],
+    [
+      "click",
+      1190,
+      205
+    ],
+    [
+      "click",
+      1137,
+      629
+    ],
+    [
+      "click",
+      1013,
+      661
+    ],
+    [
+      "click",
+      1026,
+      221
+    ],
+    [
+      "click",
+      847,
+      542
+    ],
+    [
+      "click",
+      232,
+      352
+    ],
+    [
+      "click",
+      586,
+      406
+    ],
+    [
+      "picture",
+      "tour-desktop-salvage.png"
+    ],
+    [
+      "click",
+      638,
+      157
+    ],
+    [
+      "click",
+      650,
+      508
+    ],
+    [
+      "click",
+      1190,
+      205
+    ],
+    [
+      "picture",
+      "tour-desktop-whale-route.png"
+    ],
+    [
+      "click",
+      1195,
+      76
+    ],
+    [
+      "click",
+      1190,
+      205
+    ],
+    [
+      "click",
+      183,
+      357
+    ],
+    [
+      "click",
+      1022,
+      652
+    ],
+    [
+      "click",
+      1020,
+      598
+    ],
+    [
+      "picture",
+      "tour-desktop-deep-whales.png"
+    ],
+    [
+      "click",
+      1020,
+      598
+    ],
+    [
+      "picture",
+      "tour-desktop-whale.png"
+    ],
+    [
+      "click",
+      1019,
+      604
+    ],
+    [
+      "click",
+      603,
+      504
+    ],
+    [
+      "click",
+      1190,
+      205
+    ],
+    [
+      "click",
+      910,
+      472
+    ],
+    [
+      "click",
+      1179,
+      658
+    ],
+    [
+      "reload"
+    ],
+    [
+      "picture",
+      "tour-desktop-true-end.png"
+    ],
+    [
+      "click",
+      616,
+      613
+    ],
+    [
+      "click",
+      765,
+      448
+    ],
+    [
+      "reload"
+    ]
+  ],
+  "photos": [
+    "tour-desktop-pier.png",
+    "tour-desktop-resident.png",
+    "tour-desktop-device-0.png",
+    "tour-desktop-isle-0.png",
+    "tour-desktop-device-2.png",
+    "tour-desktop-isle-2.png",
+    "tour-desktop-device-3.png",
+    "tour-desktop-seal.png",
+    "tour-desktop-isle-3.png",
+    "tour-desktop-device-4.png",
+    "tour-desktop-isle-4.png",
+    "tour-desktop-device-1.png",
+    "tour-desktop-isle-1.png",
+    "tour-desktop-jobs.png",
+    "tour-desktop-upgraded.png",
+    "tour-desktop-diver.png",
+    "tour-desktop-salvage.png",
+    "tour-desktop-whale-route.png",
+    "tour-desktop-deep-whales.png",
+    "tour-desktop-whale.png",
+    "tour-desktop-true-end.png"
+  ],
+  "errors": []
+}

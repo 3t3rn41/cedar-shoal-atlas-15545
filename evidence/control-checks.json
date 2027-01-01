@@ -1,0 +1,35 @@
+[
+  {
+    "example": "early",
+    "detected": [
+      "C05"
+    ],
+    "expected": "C05",
+    "exit_code": 1
+  },
+  {
+    "example": "sand",
+    "detected": [
+      "C03"
+    ],
+    "expected": "C03",
+    "exit_code": 1
+  },
+  {
+    "example": "repeat",
+    "detected": [
+      "C04"
+    ],
+    "expected": "C04",
+    "exit_code": 1
+  },
+  {
+    "example": "lost",
+    "detected": [
+      "C07",
+      "C08"
+    ],
+    "expected": "C07",
+    "exit_code": 1
+  }
+]

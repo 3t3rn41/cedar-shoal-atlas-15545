@@ -1,0 +1,174 @@
+{
+  "version": "140.0.7339.0",
+  "inputs": [
+    "Enter",
+    "KeyV",
+    "KeyV",
+    [
+      "tap",
+      1152,
+      112
+    ],
+    "ArrowRight",
+    "KeyT",
+    "KeyD",
+    "KeyM",
+    "KeyT",
+    "Escape",
+    "KeyM",
+    "Enter",
+    "Space",
+    "KeyE",
+    "KeyQ",
+    [
+      "hold",
+      "KeyD"
+    ],
+    [
+      "hold",
+      "ArrowLeft"
+    ],
+    "KeyE",
+    "KeyE",
+    [
+      "hold",
+      "ArrowRight"
+    ],
+    "KeyE",
+    "KeyH",
+    "KeyR",
+    "ArrowRight",
+    "Enter",
+    "Digit4",
+    "Digit1",
+    "Digit3",
+    "Digit1",
+    "Digit4",
+    "Digit2",
+    "Digit3",
+    "Enter",
+    "KeyQ",
+    "KeyF"
+  ],
+  "cases": [
+    {
+      "id": "H01",
+      "name": "小图直达深水",
+      "expected": [
+        29,
+        16,
+        6,
+        "",
+        false
+      ],
+      "observed": [
+        29,
+        16,
+        6,
+        "",
+        false
+      ],
+      "pass": true
+    },
+    {
+      "id": "H02",
+      "name": "沙洲停船及展开图等潮",
+      "expected": [
+        30,
+        16,
+        1,
+        1,
+        "sand",
+        "map"
+      ],
+      "observed": [
+        30,
+        16,
+        1,
+        1,
+        "sand",
+        "map"
+      ],
+      "pass": true
+    },
+    {
+      "id": "H03",
+      "name": "键盘导航测绘登岸",
+      "expected": [
+        "land",
+        11,
+        7,
+        1,
+        0
+      ],
+      "observed": [
+        "land",
+        11,
+        7,
+        1,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "id": "H04",
+      "name": "往返步行与第一件遗物",
+      "expected": [
+        "reward",
+        1,
+        -1
+      ],
+      "observed": [
+        "reward",
+        1,
+        -1
+      ],
+      "pass": true
+    },
+    {
+      "id": "H05",
+      "name": "纯键盘修复石笛",
+      "expected": [
+        "reward",
+        36,
+        1
+      ],
+      "observed": [
+        "reward",
+        36,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "id": "H06",
+      "name": "读档保留奖励",
+      "expected": [
+        "restored",
+        "sea",
+        1,
+        1,
+        36,
+        1,
+        0
+      ],
+      "observed": [
+        "restored",
+        "sea",
+        1,
+        1,
+        36,
+        1,
+        0
+      ],
+      "pass": true
+    }
+  ],
+  "shots": [
+    "helm-shallows.png",
+    "helm-flutes.png"
+  ],
+  "errors": [],
+  "exit": 0,
+  "pass": true
+}

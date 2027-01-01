@@ -1,0 +1,221 @@
+{
+  "suite": "browser",
+  "pass": true,
+  "exit": 0,
+  "cases": [
+    {
+      "id": "C01",
+      "requirement": "R01",
+      "title": "断网启动",
+      "initial": "独立浏览器上下文",
+      "input": "分别打开起始和参考工程并按键、点击、查看帮助",
+      "expected": "Cocos 场景存活，光标与航图响应，参考版新航程，零外联",
+      "observed": {
+        "starter": "active",
+        "game": "active",
+        "engine": "Cocos2d-HTML5 2.2.2",
+        "chromium": "140.0.7339.0",
+        "outside": 0
+      },
+      "pass": true
+    },
+    {
+      "id": "C02",
+      "requirement": "R02",
+      "title": "两种潮位归航",
+      "initial": "初始空手记，分别退潮与涨潮",
+      "input": "键盘按 D、A、B、母港的地点次序逐格驾驶，每次抵达后 E",
+      "expected": "通过两种潮位验收，允许不同水路，交图归档",
+      "observed": [
+        {
+          "tide": 0,
+          "stops": [
+            45,
+            93,
+            117,
+            138
+          ],
+          "steps": 138,
+          "seen": 603
+        },
+        {
+          "tide": 1,
+          "stops": [
+            23,
+            53,
+            77,
+            98
+          ],
+          "steps": 98,
+          "seen": 509
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C03",
+      "requirement": "R03",
+      "title": "沙洲碰撞",
+      "initial": "退潮母港",
+      "input": "驶到一道沙洲旁试航、T 涨潮穿入、T 尝试退潮，再去西北角试越界",
+      "expected": "低潮挡船，涨潮可以入格，船在沙洲时保持涨潮，边界位置固定",
+      "observed": {
+        "entry": [
+          29,
+          16,
+          "R"
+        ],
+        "low": "ebbbar",
+        "blocked": "sand",
+        "corner": [
+          0,
+          0
+        ]
+      },
+      "pass": true
+    },
+    {
+      "id": "C04",
+      "requirement": "R04",
+      "title": "重读手记",
+      "initial": "空白航程",
+      "input": "先看空白页，再前往旧盐田、重复记录，离开后按 J 翻阅",
+      "expected": "锁定未访问页，已读页留存首次步数和图文，重复测绘不增加数量",
+      "observed": {
+        "order": [
+          2
+        ],
+        "firstStep": 14,
+        "title": "旧盐田"
+      },
+      "pass": true
+    },
+    {
+      "id": "C05",
+      "requirement": "R05",
+      "title": "回港门槛",
+      "initial": "新游戏",
+      "input": "零份和两份时交图，出海尝试交图，收集第四份回港",
+      "expected": "三次提前尝试被拒，四份普通结局，归档后航行锁住",
+      "observed": {
+        "blocked": [
+          "short",
+          "short",
+          "water"
+        ],
+        "entered": [
+          2,
+          0,
+          4,
+          1
+        ],
+        "steps": 138
+      },
+      "pass": true
+    },
+    {
+      "id": "C06",
+      "requirement": "R06",
+      "title": "改道与触摸全收集",
+      "initial": "桌面与 844×390 触摸浏览器",
+      "input": "点选远处后方向键接管，再从小图规划。横屏触控完成五处记录和交图",
+      "expected": "手动操作可接管，自动逐格航行，五处全收集，重复读档一致",
+      "observed": {
+        "takeover": [
+          25,
+          16
+        ],
+        "stops": [
+          21,
+          58,
+          77,
+          96,
+          113,
+          134
+        ],
+        "steps": 134,
+        "order": [
+          1,
+          4,
+          3,
+          2,
+          0
+        ],
+        "recorded": 31,
+        "viewport": [
+          844,
+          390
+        ]
+      },
+      "pass": true
+    },
+    {
+      "id": "C07",
+      "requirement": "R07",
+      "title": "进度恢复",
+      "initial": "涨潮访问两站",
+      "input": "F 后刷新，逐项比较航程，再前往第三站交图。模拟损坏和拒写",
+      "expected": "存档还原位置与潮位、记录、航迹及探索范围，异常数据提供提示",
+      "observed": {
+        "order": [
+          3,
+          0
+        ],
+        "steps": 53,
+        "tide": 1,
+        "seen": 293,
+        "wake": 41,
+        "damaged": "recovered",
+        "blocked": "shown"
+      },
+      "pass": true
+    },
+    {
+      "id": "C08",
+      "requirement": "R08",
+      "title": "新航程",
+      "initial": "已记录一处且有航迹",
+      "input": "先取消重航，再确认并刷新",
+      "expected": "取消时保留全部进度，确认后恢复到初始状态",
+      "observed": {
+        "notes": 0,
+        "steps": 0,
+        "waits": 0,
+        "position": [
+          23,
+          16
+        ],
+        "seen": 37
+      },
+      "pass": true
+    }
+  ],
+  "clean": true,
+  "errors": [],
+  "web": [],
+  "missing": [],
+  "version": "140.0.7339.0",
+  "shots": [
+    "C01-starter.png",
+    "C01-title.png",
+    "C01-start.png",
+    "C01-help.png",
+    "C02-east-low.png",
+    "C02-east-high.png",
+    "C02-three.png",
+    "C03-shoal.png",
+    "C03-high.png",
+    "C03-edge.png",
+    "C04-blank.png",
+    "C04-journal.png",
+    "C05-short.png",
+    "C06-chart.png",
+    "C06-phone.png",
+    "C06-phone-note.png",
+    "C06-complete.png",
+    "C07-continued.png",
+    "C08-confirm.png"
+  ],
+  "browserSessions": 11,
+  "input": "input.json"
+}

@@ -1,0 +1,13 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c272a">
+<title>浅湾图志 · 开发起点</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}body{background:#0c272a;height:100vh;height:100dvh;display:grid;place-items:center;overflow:hidden;overscroll-behavior:none}
+main{position:relative;aspect-ratio:16/9;width:min(100vw,177.77778vh);width:min(100vw,177.77778dvh);touch-action:none;user-select:none;-webkit-user-select:none}
+#Cocos2dGameContainer,canvas{display:block;width:100%!important;height:100%!important;outline:none;touch-action:none}
+#sr{position:absolute;clip-path:inset(50%);overflow:hidden;width:1px;height:1px}
+</style></head><body>
+<main><canvas id="bay" width="1280" height="720" aria-label="浅湾图志起始工程，方向键移动调试光标，点地图或按 T 查看潮位示例。"></canvas><p id="sr" role="status" aria-live="polite"></p></main>
+<script>document.ccConfig={renderMode:1}</script><script src="../vendor/cocos.js"></script><script src="coast.js"></script><script src="exercise.js"></script><script src="paper.js"></script><script src="starter.js"></script></body></html>
